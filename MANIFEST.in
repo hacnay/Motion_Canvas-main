@@ -1,0 +1,9 @@
+# Include additional files in the package distribution
+include README.md
+include LICENSE
+include VERSION
+include requirements.txt
+include PROJECT_STRUCTURE.md
+recursive-include docs *.md
+recursive-exclude * __pycache__
+recursive-exclude * *.py[co]
